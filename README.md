@@ -11,7 +11,7 @@ Es un formato abierto basado en JSON (JavaScript Object Notation) diseñado para
 
 En palabras simples: es un archivo de texto plano que cualquier editor puede abrir, donde cada "feature" describe una geometría (punto, línea, polígono…) con sus propiedades asociadas.
 
-### 2. Arquitectura
+## 2. Arquitectura
 
 ```json
 {
@@ -33,7 +33,7 @@ En palabras simples: es un archivo de texto plano que cualquier editor puede abr
 }
 ```
 
-### 3. Tipos de geometría soportadas
+## 3. Tipos de geometría soportadas
 
 | Tipo | Descripción | Ejemplo de uso |
 |------|-------------|----------------|
